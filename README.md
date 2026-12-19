@@ -68,7 +68,7 @@ Is it /auth/register or /auth/login?
 ## Project Structure
 
 ```
-src/main/java/com/yourname/apigateway/
+src/main/java/com/jkoehn90/apigateway/
 ├── filter/
 │   ├── AuthenticationFilter.java
 │   └── JwtUtil.java
